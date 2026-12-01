@@ -12,6 +12,12 @@ const heatmapData = {
         "plugins"
       ]
     },
+    "2026-01-06": {
+      "count": 2,
+      "tools": [
+        "antigravity_particles"
+      ]
+    },
     "2026-01-05": {
       "count": 5327,
       "tools": [
@@ -19,16 +25,11 @@ const heatmapData = {
         "gesture_mouse_control"
       ]
     },
-    "2026-01-06": {
-      "count": 2,
-      "tools": [
-        "antigravity_particles"
-      ]
-    },
     "2026-11-23": {
-      "count": 167,
+      "count": 138,
       "tools": [
         "applens-desktop",
+        "builds",
         "mobile-visual-review",
         "pulse_neet_app"
       ]
@@ -153,15 +154,26 @@ const heatmapData = {
       ]
     },
     "2026-10-11": {
-      "count": 23,
+      "count": 22,
       "tools": [
         "design-review"
       ]
     },
     "2026-10-15": {
-      "count": 6,
+      "count": 5,
       "tools": [
         "design-review"
+      ]
+    },
+    "2026-11-29": {
+      "count": 8040,
+      "tools": [
+        ".venv_pyq",
+        "JMA_Remedies",
+        "data",
+        "design-review",
+        "docs",
+        "scripts"
       ]
     },
     "2026-10-20": {
@@ -172,7 +184,7 @@ const heatmapData = {
       ]
     },
     "2026-10-22": {
-      "count": 3,
+      "count": 1,
       "tools": [
         "design-review"
       ]
@@ -210,15 +222,15 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
-    "2026-05-01": {
-      "count": 101,
+    "2026-04-21": {
+      "count": 142,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
-    "2026-04-21": {
-      "count": 142,
+    "2026-05-01": {
+      "count": 101,
       "tools": [
         "EchoComment_Project",
         "Train UI"
@@ -544,16 +556,19 @@ const heatmapData = {
       ]
     },
     "2026-11-26": {
-      "count": 151,
+      "count": 290,
       "tools": [
         "JMA_Remedies",
         "framer-ascii-bg"
       ]
     },
     "2026-11-27": {
-      "count": 8,
+      "count": 60,
       "tools": [
-        "framer-ascii-bg"
+        "builds",
+        "framer-ascii-bg",
+        "neet-exam-platform",
+        "pulse_neet_app"
       ]
     },
     "2026-05-28": {
@@ -628,7 +643,7 @@ const heatmapData = {
       ]
     },
     "2026-11-17": {
-      "count": 483,
+      "count": 891,
       "tools": [
         "JMA_Remedies",
         "hdfc-smart-eslip-flow",
@@ -722,19 +737,19 @@ const heatmapData = {
         "Train UI"
       ]
     },
-    "2026-08-30": {
-      "count": 462,
-      "tools": [
-        "MangaReader_Project",
-        "Train UI"
-      ]
-    },
     "2026-07-22": {
       "count": 35,
       "tools": [
         "MangaReader_Project",
         "Train UI",
         "transparent-stroke-plugin"
+      ]
+    },
+    "2026-08-30": {
+      "count": 462,
+      "tools": [
+        "MangaReader_Project",
+        "Train UI"
       ]
     },
     "2026-08-04": {
@@ -2018,27 +2033,28 @@ const heatmapData = {
       ]
     },
     "2026-11-22": {
-      "count": 33,
+      "count": 45,
       "tools": [
+        "builds",
         "mobile-visual-review",
         "pulse_neet_app"
       ]
     },
     "2026-11-01": {
-      "count": 41,
+      "count": 68,
       "tools": [
         "neet-exam-platform"
       ]
     },
     "2026-11-07": {
-      "count": 13,
+      "count": 22,
       "tools": [
         "JMA_Remedies",
         "neet-exam-platform"
       ]
     },
     "2026-11-11": {
-      "count": 99,
+      "count": 100,
       "tools": [
         "android_app",
         "builds",
@@ -2244,8 +2260,28 @@ const heatmapData = {
         "docs"
       ]
     },
+    "2026-11-21": {
+      "count": 37,
+      "tools": [
+        "builds",
+        "mock_tests",
+        "pulse_neet_app"
+      ]
+    },
+    "2026-11-30": {
+      "count": 416,
+      "tools": [
+        "JMA_Remedies",
+        "builds",
+        "data",
+        "docs",
+        "pulse_neet_app",
+        "scripts",
+        "web_deploy"
+      ]
+    },
     "2026-11-20": {
-      "count": 452,
+      "count": 613,
       "tools": [
         "JMA_Remedies",
         "curriculum_tracker",
@@ -2254,15 +2290,14 @@ const heatmapData = {
         "pulse_neet_app"
       ]
     },
-    "2026-11-21": {
-      "count": 15,
+    "2026-11-28": {
+      "count": 8,
       "tools": [
-        "mock_tests",
-        "pulse_neet_app"
+        "neet-exam-platform"
       ]
     },
     "2026-11-05": {
-      "count": 2851,
+      "count": 2883,
       "tools": [
         ".agents",
         "JMA_Remedies",
@@ -2277,13 +2312,13 @@ const heatmapData = {
       ]
     },
     "2026-11-19": {
-      "count": 14,
+      "count": 23,
       "tools": [
         "JMA_Remedies"
       ]
     },
     "2026-11-06": {
-      "count": 476,
+      "count": 782,
       "tools": [
         "JMA_Remedies",
         "plugins",
@@ -2291,14 +2326,20 @@ const heatmapData = {
       ]
     },
     "2026-11-16": {
-      "count": 133,
+      "count": 246,
       "tools": [
         "JMA_Remedies",
         "remote_blender_pipeline_v2"
       ]
     },
     "2026-11-25": {
-      "count": 319,
+      "count": 637,
+      "tools": [
+        "JMA_Remedies"
+      ]
+    },
+    "2026-12-01": {
+      "count": 114,
       "tools": [
         "JMA_Remedies"
       ]
@@ -2329,8 +2370,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 41858,
-  "totalTools": 118,
-  "productionRate": 9.8,
-  "lastUpdated": "2026-11-27T04:07:53.641714"
+  "totalLastYear": 52012,
+  "totalTools": 121,
+  "productionRate": 10.1,
+  "lastUpdated": "2026-12-01T14:34:32.934290"
 };
