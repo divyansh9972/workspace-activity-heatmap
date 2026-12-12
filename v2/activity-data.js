@@ -12,10 +12,19 @@ const heatmapData = {
         "plugins"
       ]
     },
-    "2026-01-06": {
-      "count": 2,
+    "2026-12-10": {
+      "count": 189,
       "tools": [
-        "antigravity_particles"
+        "alarm-overload-reel-2d",
+        "reel"
+      ]
+    },
+    "2026-12-11": {
+      "count": 6,
+      "tools": [
+        "alarm-overload-reel-2d",
+        "mnc-design-leads",
+        "reel"
       ]
     },
     "2026-01-05": {
@@ -23,6 +32,12 @@ const heatmapData = {
       "tools": [
         "antigravity_particles",
         "gesture_mouse_control"
+      ]
+    },
+    "2026-01-06": {
+      "count": 2,
+      "tools": [
+        "antigravity_particles"
       ]
     },
     "2026-11-23": {
@@ -36,6 +51,12 @@ const heatmapData = {
     },
     "2019-06-18": {
       "count": 1,
+      "tools": [
+        "applens-desktop"
+      ]
+    },
+    "2026-12-13": {
+      "count": 14,
       "tools": [
         "applens-desktop"
       ]
@@ -165,6 +186,13 @@ const heatmapData = {
         "design-review"
       ]
     },
+    "2026-10-20": {
+      "count": 30,
+      "tools": [
+        "design-review",
+        "hdfc-smart-eslip-flow"
+      ]
+    },
     "2026-11-29": {
       "count": 8040,
       "tools": [
@@ -174,13 +202,6 @@ const heatmapData = {
         "design-review",
         "docs",
         "scripts"
-      ]
-    },
-    "2026-10-20": {
-      "count": 30,
-      "tools": [
-        "design-review",
-        "hdfc-smart-eslip-flow"
       ]
     },
     "2026-10-22": {
@@ -222,15 +243,15 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
-    "2026-04-21": {
-      "count": 142,
+    "2026-05-01": {
+      "count": 101,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
-    "2026-05-01": {
-      "count": 101,
+    "2026-04-21": {
+      "count": 142,
       "tools": [
         "EchoComment_Project",
         "Train UI"
@@ -542,17 +563,17 @@ const heatmapData = {
         "figma_text_style_generator"
       ]
     },
-    "2026-05-23": {
-      "count": 27,
-      "tools": [
-        "financial-strategy-engine"
-      ]
-    },
     "2026-05-21": {
       "count": 133,
       "tools": [
         "financial-strategy-engine",
         "html-to-figma"
+      ]
+    },
+    "2026-05-23": {
+      "count": 27,
+      "tools": [
+        "financial-strategy-engine"
       ]
     },
     "2026-11-26": {
@@ -571,17 +592,17 @@ const heatmapData = {
         "pulse_neet_app"
       ]
     },
-    "2026-05-28": {
-      "count": 58,
-      "tools": [
-        "gemini-projects-workspace"
-      ]
-    },
     "2026-05-22": {
       "count": 28,
       "tools": [
         "gemini-projects-workspace",
         "html-to-figma"
+      ]
+    },
+    "2026-05-28": {
+      "count": 58,
+      "tools": [
+        "gemini-projects-workspace"
       ]
     },
     "2026-05-20": {
@@ -2326,7 +2347,7 @@ const heatmapData = {
       ]
     },
     "2026-11-16": {
-      "count": 246,
+      "count": 245,
       "tools": [
         "JMA_Remedies",
         "remote_blender_pipeline_v2"
@@ -2338,8 +2359,14 @@ const heatmapData = {
         "JMA_Remedies"
       ]
     },
+    "2026-12-12": {
+      "count": 1,
+      "tools": [
+        "JMA_Remedies"
+      ]
+    },
     "2026-12-01": {
-      "count": 114,
+      "count": 121,
       "tools": [
         "JMA_Remedies"
       ]
@@ -2370,8 +2397,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 52012,
-  "totalTools": 121,
-  "productionRate": 10.1,
-  "lastUpdated": "2026-12-01T14:34:32.934290"
+  "totalLastYear": 52228,
+  "totalTools": 123,
+  "productionRate": 10.2,
+  "lastUpdated": "2026-12-13T04:00:00.696195"
 };
