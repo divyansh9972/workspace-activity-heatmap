@@ -27,6 +27,12 @@ const heatmapData = {
         "reel"
       ]
     },
+    "2026-01-06": {
+      "count": 2,
+      "tools": [
+        "antigravity_particles"
+      ]
+    },
     "2026-01-05": {
       "count": 5327,
       "tools": [
@@ -34,14 +40,14 @@ const heatmapData = {
         "gesture_mouse_control"
       ]
     },
-    "2026-01-06": {
-      "count": 2,
+    "2026-12-13": {
+      "count": 73,
       "tools": [
-        "antigravity_particles"
+        "applens-desktop"
       ]
     },
     "2026-11-23": {
-      "count": 138,
+      "count": 80,
       "tools": [
         "applens-desktop",
         "builds",
@@ -49,14 +55,14 @@ const heatmapData = {
         "pulse_neet_app"
       ]
     },
-    "2019-06-18": {
-      "count": 1,
+    "2026-12-14": {
+      "count": 136,
       "tools": [
         "applens-desktop"
       ]
     },
-    "2026-12-13": {
-      "count": 14,
+    "2019-06-18": {
+      "count": 1,
       "tools": [
         "applens-desktop"
       ]
@@ -186,13 +192,6 @@ const heatmapData = {
         "design-review"
       ]
     },
-    "2026-10-20": {
-      "count": 30,
-      "tools": [
-        "design-review",
-        "hdfc-smart-eslip-flow"
-      ]
-    },
     "2026-11-29": {
       "count": 8040,
       "tools": [
@@ -202,6 +201,13 @@ const heatmapData = {
         "design-review",
         "docs",
         "scripts"
+      ]
+    },
+    "2026-10-20": {
+      "count": 30,
+      "tools": [
+        "design-review",
+        "hdfc-smart-eslip-flow"
       ]
     },
     "2026-10-22": {
@@ -243,15 +249,15 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
-    "2026-05-01": {
-      "count": 101,
+    "2026-04-21": {
+      "count": 142,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
-    "2026-04-21": {
-      "count": 142,
+    "2026-05-01": {
+      "count": 101,
       "tools": [
         "EchoComment_Project",
         "Train UI"
@@ -563,17 +569,17 @@ const heatmapData = {
         "figma_text_style_generator"
       ]
     },
+    "2026-05-23": {
+      "count": 27,
+      "tools": [
+        "financial-strategy-engine"
+      ]
+    },
     "2026-05-21": {
       "count": 133,
       "tools": [
         "financial-strategy-engine",
         "html-to-figma"
-      ]
-    },
-    "2026-05-23": {
-      "count": 27,
-      "tools": [
-        "financial-strategy-engine"
       ]
     },
     "2026-11-26": {
@@ -739,6 +745,13 @@ const heatmapData = {
         "livekit-vercel-api"
       ]
     },
+    "2026-07-21": {
+      "count": 447,
+      "tools": [
+        "MangaReader_Project",
+        "Train UI"
+      ]
+    },
     "2026-07-09": {
       "count": 249,
       "tools": [
@@ -751,8 +764,8 @@ const heatmapData = {
         "pdf-teleprompter"
       ]
     },
-    "2026-07-21": {
-      "count": 447,
+    "2026-08-30": {
+      "count": 462,
       "tools": [
         "MangaReader_Project",
         "Train UI"
@@ -764,13 +777,6 @@ const heatmapData = {
         "MangaReader_Project",
         "Train UI",
         "transparent-stroke-plugin"
-      ]
-    },
-    "2026-08-30": {
-      "count": 462,
-      "tools": [
-        "MangaReader_Project",
-        "Train UI"
       ]
     },
     "2026-08-04": {
@@ -2397,8 +2403,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 52228,
+  "totalLastYear": 52365,
   "totalTools": 123,
   "productionRate": 10.2,
-  "lastUpdated": "2026-12-13T04:00:00.696195"
+  "lastUpdated": "2026-12-14T13:35:56.066369"
 };
