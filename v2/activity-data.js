@@ -27,17 +27,17 @@ const heatmapData = {
         "reel"
       ]
     },
-    "2026-01-06": {
-      "count": 2,
-      "tools": [
-        "antigravity_particles"
-      ]
-    },
     "2026-01-05": {
       "count": 5327,
       "tools": [
         "antigravity_particles",
         "gesture_mouse_control"
+      ]
+    },
+    "2026-01-06": {
+      "count": 2,
+      "tools": [
+        "antigravity_particles"
       ]
     },
     "2026-12-13": {
@@ -55,10 +55,25 @@ const heatmapData = {
         "pulse_neet_app"
       ]
     },
+    "2026-12-15": {
+      "count": 39,
+      "tools": [
+        "applens-desktop",
+        "design-review"
+      ]
+    },
     "2026-12-14": {
-      "count": 136,
+      "count": 146,
       "tools": [
         "applens-desktop"
+      ]
+    },
+    "2026-12-16": {
+      "count": 101,
+      "tools": [
+        "applens-desktop",
+        "design-review",
+        "figma-match-layout-plugin"
       ]
     },
     "2019-06-18": {
@@ -126,7 +141,7 @@ const heatmapData = {
       ]
     },
     "2026-09-15": {
-      "count": 798,
+      "count": 799,
       "tools": [
         "Train UI",
         "design-review",
@@ -165,7 +180,7 @@ const heatmapData = {
       ]
     },
     "2026-09-11": {
-      "count": 203,
+      "count": 209,
       "tools": [
         "College-Canteen",
         "DNS_Tracker",
@@ -181,15 +196,22 @@ const heatmapData = {
       ]
     },
     "2026-10-11": {
-      "count": 22,
+      "count": 23,
       "tools": [
         "design-review"
       ]
     },
     "2026-10-15": {
-      "count": 5,
+      "count": 6,
       "tools": [
         "design-review"
+      ]
+    },
+    "2026-10-20": {
+      "count": 30,
+      "tools": [
+        "design-review",
+        "hdfc-smart-eslip-flow"
       ]
     },
     "2026-11-29": {
@@ -201,13 +223,6 @@ const heatmapData = {
         "design-review",
         "docs",
         "scripts"
-      ]
-    },
-    "2026-10-20": {
-      "count": 30,
-      "tools": [
-        "design-review",
-        "hdfc-smart-eslip-flow"
       ]
     },
     "2026-10-22": {
@@ -249,15 +264,15 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
-    "2026-04-21": {
-      "count": 142,
+    "2026-05-01": {
+      "count": 101,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
-    "2026-05-01": {
-      "count": 101,
+    "2026-04-21": {
+      "count": 142,
       "tools": [
         "EchoComment_Project",
         "Train UI"
@@ -422,7 +437,7 @@ const heatmapData = {
       ]
     },
     "2026-06-02": {
-      "count": 33,
+      "count": 42,
       "tools": [
         "Figma all plugin",
         "figma-auto-layout-plugin",
@@ -598,17 +613,17 @@ const heatmapData = {
         "pulse_neet_app"
       ]
     },
+    "2026-05-28": {
+      "count": 58,
+      "tools": [
+        "gemini-projects-workspace"
+      ]
+    },
     "2026-05-22": {
       "count": 28,
       "tools": [
         "gemini-projects-workspace",
         "html-to-figma"
-      ]
-    },
-    "2026-05-28": {
-      "count": 58,
-      "tools": [
-        "gemini-projects-workspace"
       ]
     },
     "2026-05-20": {
@@ -2403,8 +2418,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 52365,
+  "totalLastYear": 52533,
   "totalTools": 123,
   "productionRate": 10.2,
-  "lastUpdated": "2026-12-14T13:35:56.066369"
+  "lastUpdated": "2026-12-16T20:54:09.840081"
 };
