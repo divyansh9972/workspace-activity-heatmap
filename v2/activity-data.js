@@ -13,9 +13,10 @@ const heatmapData = {
       ]
     },
     "2026-12-10": {
-      "count": 189,
+      "count": 193,
       "tools": [
         "alarm-overload-reel-2d",
+        "interview-speech-analyzer",
         "reel"
       ]
     },
@@ -28,13 +29,13 @@ const heatmapData = {
       ]
     },
     "2026-12-19": {
-      "count": 11,
+      "count": 10,
       "tools": [
         "applens-desktop"
       ]
     },
     "2026-12-18": {
-      "count": 273,
+      "count": 182,
       "tools": [
         "applens-desktop",
         "console-error-tester",
@@ -42,36 +43,39 @@ const heatmapData = {
       ]
     },
     "2026-12-13": {
-      "count": 73,
+      "count": 77,
       "tools": [
-        "applens-desktop"
+        "applens-desktop",
+        "interview-speech-analyzer"
       ]
     },
     "2026-11-23": {
-      "count": 74,
+      "count": 80,
       "tools": [
+        "NEET",
         "applens-desktop",
         "mobile-visual-review"
       ]
     },
-    "2026-12-14": {
-      "count": 86,
+    "2026-12-22": {
+      "count": 119,
       "tools": [
         "applens-desktop"
       ]
     },
-    "2026-12-17": {
-      "count": 287,
+    "2026-12-14": {
+      "count": 84,
       "tools": [
         "applens-desktop"
       ]
     },
     "2026-12-16": {
-      "count": 112,
+      "count": 116,
       "tools": [
         "applens-desktop",
         "design-review",
-        "figma-match-layout-plugin"
+        "figma-match-layout-plugin",
+        "interview-speech-analyzer"
       ]
     },
     "2026-12-15": {
@@ -79,6 +83,12 @@ const heatmapData = {
       "tools": [
         "applens-desktop",
         "design-review"
+      ]
+    },
+    "2026-12-17": {
+      "count": 286,
+      "tools": [
+        "applens-desktop"
       ]
     },
     "2019-06-18": {
@@ -179,18 +189,19 @@ const heatmapData = {
         "design-review"
       ]
     },
+    "2026-11-29": {
+      "count": 8040,
+      "tools": [
+        "JMA_Remedies",
+        "NEET",
+        "design-review"
+      ]
+    },
     "2026-10-20": {
       "count": 30,
       "tools": [
         "design-review",
         "hdfc-smart-eslip-flow"
-      ]
-    },
-    "2026-11-29": {
-      "count": 146,
-      "tools": [
-        "JMA_Remedies",
-        "design-review"
       ]
     },
     "2026-10-22": {
@@ -212,8 +223,9 @@ const heatmapData = {
       ]
     },
     "2026-09-17": {
-      "count": 227,
+      "count": 230,
       "tools": [
+        "Snap",
         "Train UI",
         "design-systems",
         "field-time-tracker"
@@ -227,7 +239,7 @@ const heatmapData = {
       ]
     },
     "2026-05-02": {
-      "count": 21,
+      "count": 36,
       "tools": [
         "EchoComment_Project",
         "FieldTimeTrackerAndroid",
@@ -249,15 +261,17 @@ const heatmapData = {
       ]
     },
     "2026-06-30": {
-      "count": 25,
+      "count": 39,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "figma book simulator"
       ]
     },
     "2026-07-01": {
-      "count": 71,
+      "count": 76,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "remove-mdash-figma-plugin"
       ]
     },
     "2026-07-17": {
@@ -288,9 +302,10 @@ const heatmapData = {
       ]
     },
     "2026-08-01": {
-      "count": 8,
+      "count": 11,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "PostureMonitor_Suite"
       ]
     },
     "2026-08-03": {
@@ -301,55 +316,70 @@ const heatmapData = {
       ]
     },
     "2026-06-05": {
-      "count": 16,
+      "count": 26,
       "tools": [
         "Figma all plugin",
         "MangaReader_Project",
-        "Train UI"
+        "Snap",
+        "Train UI",
+        "figma-auto-layout-plugin",
+        "figma-color-mapper"
       ]
     },
     "2026-07-23": {
-      "count": 1,
+      "count": 9,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "html-to-figma"
       ]
     },
     "2026-06-02": {
-      "count": 35,
+      "count": 42,
       "tools": [
         "Figma all plugin",
+        "figma-auto-layout-plugin",
         "figma-match-layout-plugin"
       ]
     },
     "2026-06-26": {
-      "count": 18,
+      "count": 37,
       "tools": [
         "Figma all plugin",
-        "figma-match-layout-plugin"
+        "figma-element-replacer",
+        "figma-match-layout-plugin",
+        "figma-remove-drop-shadow",
+        "figma_text_style_generator"
       ]
     },
     "2026-06-22": {
-      "count": 5,
+      "count": 12,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "figma-font-replacer"
       ]
     },
     "2026-06-28": {
-      "count": 1,
+      "count": 8,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "figma-text-color-style-matcher"
       ]
     },
     "2026-06-01": {
-      "count": 3,
+      "count": 15,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "Resize",
+        "figma-text-color-style-matcher",
+        "figma-text-style-matcher"
       ]
     },
     "2026-06-24": {
-      "count": 5,
+      "count": 41,
       "tools": [
-        "Figma all plugin"
+        "Figma all plugin",
+        "figma book simulator",
+        "text-splitter-plugin"
       ]
     },
     "2026-07-28": {
@@ -359,8 +389,9 @@ const heatmapData = {
       ]
     },
     "2026-11-27": {
-      "count": 8,
+      "count": 62,
       "tools": [
+        "NEET",
         "framer-ascii-bg"
       ]
     },
@@ -371,9 +402,10 @@ const heatmapData = {
       ]
     },
     "2026-05-22": {
-      "count": 19,
+      "count": 28,
       "tools": [
-        "gemini-projects-workspace"
+        "gemini-projects-workspace",
+        "html-to-figma"
       ]
     },
     "2026-05-20": {
@@ -417,9 +449,10 @@ const heatmapData = {
       ]
     },
     "2026-11-17": {
-      "count": 887,
+      "count": 891,
       "tools": [
         "JMA_Remedies",
+        "NEET",
         "hdfc-smart-eslip-flow",
         "neet-exam-platform",
         "remote_blender_pipeline_v2"
@@ -456,13 +489,15 @@ const heatmapData = {
       ]
     },
     "2026-07-09": {
-      "count": 97,
+      "count": 249,
       "tools": [
         "College-Canteen",
         "MangaReader_Project",
+        "Projects",
         "Train UI",
         "canteen-pwa",
-        "dil"
+        "dil",
+        "pdf-teleprompter"
       ]
     },
     "2026-07-21": {
@@ -472,15 +507,16 @@ const heatmapData = {
         "Train UI"
       ]
     },
-    "2026-08-30": {
-      "count": 462,
+    "2026-07-22": {
+      "count": 35,
       "tools": [
         "MangaReader_Project",
-        "Train UI"
+        "Train UI",
+        "transparent-stroke-plugin"
       ]
     },
-    "2026-07-22": {
-      "count": 28,
+    "2026-08-30": {
+      "count": 462,
       "tools": [
         "MangaReader_Project",
         "Train UI"
@@ -572,9 +608,10 @@ const heatmapData = {
       ]
     },
     "2026-01-07": {
-      "count": 3,
+      "count": 27,
       "tools": [
         "MangaReader_Project",
+        "Old figma MCP",
         "Train UI"
       ]
     },
@@ -1766,33 +1803,38 @@ const heatmapData = {
       ]
     },
     "2026-11-22": {
-      "count": 19,
+      "count": 45,
       "tools": [
+        "NEET",
         "mobile-visual-review"
       ]
     },
     "2026-11-01": {
-      "count": 41,
+      "count": 68,
       "tools": [
+        "NEET",
         "neet-exam-platform"
       ]
     },
     "2026-11-07": {
-      "count": 20,
+      "count": 22,
       "tools": [
         "JMA_Remedies",
+        "NEET",
         "neet-exam-platform"
       ]
     },
     "2026-11-11": {
-      "count": 1,
+      "count": 100,
       "tools": [
+        "NEET",
         "neet-exam-platform"
       ]
     },
     "2026-11-12": {
-      "count": 1,
+      "count": 58,
       "tools": [
+        "NEET",
         "tools-lab-framer"
       ]
     },
@@ -1803,47 +1845,50 @@ const heatmapData = {
       ]
     },
     "2026-01-06": {
-      "count": 1,
+      "count": 2,
       "tools": [
         "antigravity_particles"
       ]
     },
     "2026-01-09": {
-      "count": 11,
+      "count": 26,
       "tools": [
         "ar_wifi_tracker",
-        "bluetooth_tracker"
+        "bluetooth_tracker",
+        "off_axis_project"
       ]
     },
     "2026-03-22": {
-      "count": 22,
+      "count": 44,
       "tools": [
         "audio-visualizer-editor"
       ]
     },
     "2026-01-14": {
-      "count": 11,
+      "count": 24,
       "tools": [
+        "Old figma MCP",
         "blender_hand_mocap"
       ]
     },
     "2026-01-13": {
-      "count": 4152,
+      "count": 8346,
       "tools": [
         "blender_hand_mocap",
         "figma_text_style_generator"
       ]
     },
     "2023-04-05": {
-      "count": 33,
+      "count": 66,
       "tools": [
         "blender_hand_mocap"
       ]
     },
     "2026-01-12": {
-      "count": 15,
+      "count": 39,
       "tools": [
-        "blender_phone_cam"
+        "blender_phone_cam",
+        "off_axis_projection"
       ]
     },
     "2026-08-06": {
@@ -1886,73 +1931,75 @@ const heatmapData = {
       ]
     },
     "2026-01-08": {
-      "count": 8,
+      "count": 26,
       "tools": [
         "DoSimply",
-        "DoSimply Work Update"
+        "DoSimply Work Update",
+        "google_tasks_extension_v3"
       ]
     },
     "2026-01-10": {
-      "count": 3,
+      "count": 6,
       "tools": [
         "DoSimply"
       ]
     },
     "2026-02-23": {
-      "count": 4,
+      "count": 20,
       "tools": [
-        "DoSimply Work Update"
+        "DoSimply Work Update",
+        "livekit-vercel-api"
       ]
     },
     "2026-05-01": {
-      "count": 33,
+      "count": 101,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
     "2026-04-16": {
-      "count": 46,
+      "count": 90,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
     "2026-04-19": {
-      "count": 21,
+      "count": 69,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
     "2026-04-21": {
-      "count": 73,
+      "count": 142,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
     "2026-04-25": {
-      "count": 6,
+      "count": 40,
       "tools": [
         "EchoComment_Project"
       ]
     },
     "2026-04-30": {
-      "count": 5,
+      "count": 26,
       "tools": [
         "EchoComment_Project"
       ]
     },
     "2026-05-04": {
-      "count": 14,
+      "count": 39,
       "tools": [
         "EchoComment_Project",
         "Train UI"
       ]
     },
     "2026-05-19": {
-      "count": 13,
+      "count": 36,
       "tools": [
         "EchoComment_Project",
         "Train UI",
@@ -1960,31 +2007,32 @@ const heatmapData = {
       ]
     },
     "2026-03-03": {
-      "count": 6,
+      "count": 12,
       "tools": [
         "farmer-voice-agent"
       ]
     },
     "2026-02-14": {
-      "count": 16,
+      "count": 32,
       "tools": [
         "figma-mcp-server"
       ]
     },
     "2026-02-05": {
-      "count": 31,
+      "count": 78,
       "tools": [
-        "figma-mcp-server"
+        "figma-mcp-server",
+        "html_to_figma_plugin"
       ]
     },
     "2026-05-18": {
-      "count": 11,
+      "count": 29,
       "tools": [
         "figma-remote-clicker"
       ]
     },
     "2026-05-16": {
-      "count": 6,
+      "count": 12,
       "tools": [
         "figma-remote-clicker"
       ]
@@ -1996,32 +2044,34 @@ const heatmapData = {
       ]
     },
     "2026-03-01": {
-      "count": 2,
+      "count": 4,
       "tools": [
         "figma_text_style_generator"
       ]
     },
     "2026-02-25": {
-      "count": 1,
+      "count": 2,
       "tools": [
         "figma_text_style_generator"
       ]
     },
     "2026-05-09": {
-      "count": 28,
+      "count": 56,
       "tools": [
         "GeminiProjects"
       ]
     },
     "2026-01-05": {
-      "count": 1604,
+      "count": 5327,
       "tools": [
+        "antigravity_particles",
         "gesture_mouse_control"
       ]
     },
     "2026-07-29": {
-      "count": 5,
+      "count": 29,
       "tools": [
+        "PostureMonitor_Suite",
         "ide-remote-control"
       ]
     },
@@ -2039,15 +2089,17 @@ const heatmapData = {
       ]
     },
     "2026-07-25": {
-      "count": 13,
+      "count": 32,
       "tools": [
-        "Train UI"
+        "Train UI",
+        "pdf-teleprompter"
       ]
     },
     "2026-07-10": {
-      "count": 3,
+      "count": 118,
       "tools": [
-        "Train UI"
+        "Train UI",
+        "pdf-teleprompter"
       ]
     },
     "2026-08-28": {
@@ -2099,9 +2151,10 @@ const heatmapData = {
       ]
     },
     "2026-11-20": {
-      "count": 425,
+      "count": 614,
       "tools": [
         "JMA_Remedies",
+        "NEET",
         "plugins"
       ]
     },
@@ -2124,9 +2177,10 @@ const heatmapData = {
       ]
     },
     "2026-11-30": {
-      "count": 12,
+      "count": 417,
       "tools": [
-        "JMA_Remedies"
+        "JMA_Remedies",
+        "NEET"
       ]
     },
     "2026-11-04": {
@@ -2153,10 +2207,244 @@ const heatmapData = {
       "tools": [
         "remote_blender_pipeline_v2"
       ]
+    },
+    "2026-06-19": {
+      "count": 23,
+      "tools": [
+        "figma book simulator"
+      ]
+    },
+    "2026-08-18": {
+      "count": 36,
+      "tools": [
+        "figma book simulator"
+      ]
+    },
+    "2026-08-17": {
+      "count": 8,
+      "tools": [
+        "figma book simulator"
+      ]
+    },
+    "2026-07-04": {
+      "count": 7,
+      "tools": [
+        "figma book simulator"
+      ]
+    },
+    "2026-07-06": {
+      "count": 4,
+      "tools": [
+        "figma book simulator",
+        "remove-mdash-figma-plugin"
+      ]
+    },
+    "2026-06-06": {
+      "count": 8,
+      "tools": [
+        "figma-component-replacer",
+        "figma-text-style-matcher"
+      ]
+    },
+    "2026-08-10": {
+      "count": 14,
+      "tools": [
+        "figma-remote-clicker"
+      ]
+    },
+    "2026-07-03": {
+      "count": 6,
+      "tools": [
+        "figma-remove-assets"
+      ]
+    },
+    "2026-06-10": {
+      "count": 2,
+      "tools": [
+        "figma-text-style-matcher"
+      ]
+    },
+    "2026-05-21": {
+      "count": 133,
+      "tools": [
+        "financial-strategy-engine",
+        "html-to-figma"
+      ]
+    },
+    "2026-05-23": {
+      "count": 27,
+      "tools": [
+        "financial-strategy-engine"
+      ]
+    },
+    "2025-06-11": {
+      "count": 1,
+      "tools": [
+        "gesture_mouse_control"
+      ]
+    },
+    "2026-01-17": {
+      "count": 122,
+      "tools": [
+        "google-tasks-widget"
+      ]
+    },
+    "2026-03-12": {
+      "count": 1,
+      "tools": [
+        "HDFC_Automator"
+      ]
+    },
+    "2026-05-27": {
+      "count": 50,
+      "tools": [
+        "html-to-figma"
+      ]
+    },
+    "2026-05-24": {
+      "count": 49,
+      "tools": [
+        "html-to-figma"
+      ]
+    },
+    "2026-02-06": {
+      "count": 5,
+      "tools": [
+        "html_to_figma_plugin"
+      ]
+    },
+    "2026-12-09": {
+      "count": 30503,
+      "tools": [
+        "interview-speech-analyzer"
+      ]
+    },
+    "2026-12-21": {
+      "count": 4,
+      "tools": [
+        "interview-speech-analyzer"
+      ]
+    },
+    "2026-07-08": {
+      "count": 14,
+      "tools": [
+        "Projects",
+        "layout-guide-plugin"
+      ]
+    },
+    "2026-02-24": {
+      "count": 6,
+      "tools": [
+        "livekit-vercel-api"
+      ]
+    },
+    "2026-09-26": {
+      "count": 171,
+      "tools": [
+        "LiveReconstruction",
+        "PolyLayout"
+      ]
+    },
+    "2026-11-10": {
+      "count": 287,
+      "tools": [
+        "NEET"
+      ]
+    },
+    "2026-11-13": {
+      "count": 99,
+      "tools": [
+        "NEET"
+      ]
+    },
+    "2026-11-21": {
+      "count": 37,
+      "tools": [
+        "NEET"
+      ]
+    },
+    "2026-11-28": {
+      "count": 8,
+      "tools": [
+        "NEET"
+      ]
+    },
+    "2026-01-11": {
+      "count": 3,
+      "tools": [
+        "off_axis_projection"
+      ]
+    },
+    "2026-07-30": {
+      "count": 85,
+      "tools": [
+        "PostureMonitor_Suite"
+      ]
+    },
+    "2026-07-31": {
+      "count": 3,
+      "tools": [
+        "PostureMonitor_Suite"
+      ]
+    },
+    "2026-08-02": {
+      "count": 12,
+      "tools": [
+        "PostureMonitor_Suite"
+      ]
+    },
+    "2026-07-16": {
+      "count": 25,
+      "tools": [
+        "Projects"
+      ]
+    },
+    "2026-07-15": {
+      "count": 3,
+      "tools": [
+        "Projects"
+      ]
+    },
+    "2026-06-25": {
+      "count": 7,
+      "tools": [
+        "Resize"
+      ]
+    },
+    "2026-04-26": {
+      "count": 48,
+      "tools": [
+        "sam-video-animator"
+      ]
+    },
+    "2026-06-03": {
+      "count": 1,
+      "tools": [
+        "Snap"
+      ]
+    },
+    "2026-05-31": {
+      "count": 61,
+      "tools": [
+        "Snap"
+      ]
+    },
+    "2026-05-30": {
+      "count": 5,
+      "tools": [
+        "Snap"
+      ]
+    },
+    "2026-10-03": {
+      "count": 120,
+      "tools": [
+        "Snap",
+        "visual-os"
+      ]
     }
   },
-  "totalLastYear": 34070,
-  "totalTools": 67,
-  "productionRate": 5.6,
-  "lastUpdated": "2026-12-20T02:34:44.246269"
+  "totalLastYear": 83838,
+  "totalTools": 118,
+  "productionRate": 9.8,
+  "lastUpdated": "2026-12-23T02:44:39.297211"
 };
