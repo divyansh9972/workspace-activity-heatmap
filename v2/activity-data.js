@@ -49,18 +49,18 @@ const heatmapData = {
         "interview-speech-analyzer"
       ]
     },
+    "2026-12-22": {
+      "count": 119,
+      "tools": [
+        "applens-desktop"
+      ]
+    },
     "2026-11-23": {
       "count": 80,
       "tools": [
         "NEET",
         "applens-desktop",
         "mobile-visual-review"
-      ]
-    },
-    "2026-12-22": {
-      "count": 119,
-      "tools": [
-        "applens-desktop"
       ]
     },
     "2026-12-14": {
@@ -222,19 +222,19 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
+    "2026-10-12": {
+      "count": 75,
+      "tools": [
+        "FieldTimeTrackerAndroid",
+        "field-time-tracker"
+      ]
+    },
     "2026-09-17": {
       "count": 230,
       "tools": [
         "Snap",
         "Train UI",
         "design-systems",
-        "field-time-tracker"
-      ]
-    },
-    "2026-10-12": {
-      "count": 75,
-      "tools": [
-        "FieldTimeTrackerAndroid",
         "field-time-tracker"
       ]
     },
@@ -2264,17 +2264,17 @@ const heatmapData = {
         "figma-text-style-matcher"
       ]
     },
+    "2026-05-23": {
+      "count": 27,
+      "tools": [
+        "financial-strategy-engine"
+      ]
+    },
     "2026-05-21": {
       "count": 133,
       "tools": [
         "financial-strategy-engine",
         "html-to-figma"
-      ]
-    },
-    "2026-05-23": {
-      "count": 27,
-      "tools": [
-        "financial-strategy-engine"
       ]
     },
     "2025-06-11": {
@@ -2446,5 +2446,5 @@ const heatmapData = {
   "totalLastYear": 83838,
   "totalTools": 118,
   "productionRate": 9.8,
-  "lastUpdated": "2026-12-23T02:46:15.712355"
+  "lastUpdated": "2026-12-26T19:42:21.601827"
 };
