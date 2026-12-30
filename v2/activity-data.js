@@ -49,18 +49,18 @@ const heatmapData = {
         "interview-speech-analyzer"
       ]
     },
-    "2026-12-22": {
-      "count": 119,
-      "tools": [
-        "applens-desktop"
-      ]
-    },
     "2026-11-23": {
       "count": 80,
       "tools": [
         "NEET",
         "applens-desktop",
         "mobile-visual-review"
+      ]
+    },
+    "2026-12-22": {
+      "count": 119,
+      "tools": [
+        "applens-desktop"
       ]
     },
     "2026-12-14": {
@@ -395,17 +395,17 @@ const heatmapData = {
         "framer-ascii-bg"
       ]
     },
-    "2026-05-28": {
-      "count": 58,
-      "tools": [
-        "gemini-projects-workspace"
-      ]
-    },
     "2026-05-22": {
       "count": 28,
       "tools": [
         "gemini-projects-workspace",
         "html-to-figma"
+      ]
+    },
+    "2026-05-28": {
+      "count": 58,
+      "tools": [
+        "gemini-projects-workspace"
       ]
     },
     "2026-05-20": {
@@ -488,6 +488,13 @@ const heatmapData = {
         "lightweight-vlc-player"
       ]
     },
+    "2026-07-21": {
+      "count": 447,
+      "tools": [
+        "MangaReader_Project",
+        "Train UI"
+      ]
+    },
     "2026-07-09": {
       "count": 249,
       "tools": [
@@ -498,13 +505,6 @@ const heatmapData = {
         "canteen-pwa",
         "dil",
         "pdf-teleprompter"
-      ]
-    },
-    "2026-07-21": {
-      "count": 447,
-      "tools": [
-        "MangaReader_Project",
-        "Train UI"
       ]
     },
     "2026-07-22": {
@@ -1831,6 +1831,36 @@ const heatmapData = {
         "neet-exam-platform"
       ]
     },
+    "2026-12-29": {
+      "count": 143,
+      "tools": [
+        "personal-finance-planner"
+      ]
+    },
+    "2026-12-26": {
+      "count": 299,
+      "tools": [
+        "personal-finance-planner"
+      ]
+    },
+    "2026-12-27": {
+      "count": 91,
+      "tools": [
+        "personal-finance-planner"
+      ]
+    },
+    "2026-12-28": {
+      "count": 98,
+      "tools": [
+        "personal-finance-planner"
+      ]
+    },
+    "2026-12-30": {
+      "count": 8,
+      "tools": [
+        "personal-finance-planner"
+      ]
+    },
     "2026-11-12": {
       "count": 58,
       "tools": [
@@ -2443,8 +2473,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 83838,
-  "totalTools": 118,
-  "productionRate": 9.8,
-  "lastUpdated": "2026-12-26T19:42:21.601827"
+  "totalLastYear": 84465,
+  "totalTools": 119,
+  "productionRate": 9.9,
+  "lastUpdated": "2026-12-30T17:25:04.848996"
 };
