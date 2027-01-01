@@ -184,8 +184,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function renderHeatmap(data) {
         activeData = data || { contributions: {}, totalLastYear: 0, totalTools: 0, productionRate: 0, lastUpdated: null };
-        const currentYearForHeader = new Date().getFullYear();
-        contributionCount.textContent = `${(activeData.totalTools || 0).toLocaleString()} Tools Built in ${currentYearForHeader}`;
+        const yearParam = parseInt(urlParams.get('year'), 10);
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const useFixedYear = !Number.isNaN(yearParam) && yearParam >= 2000 && yearParam <= 2100;
+
+        contributionCount.textContent = useFixedYear
+            ? `${(activeData.totalTools || 0).toLocaleString()} Tools Built in ${yearParam}`
+            : `${(activeData.totalTools || 0).toLocaleString()} Tools Built in the Last Year`;
         if (productionRate) {
             productionRate.textContent = `~${activeData.productionRate || 0} / month`;
         }
@@ -194,7 +200,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const lastUpdatedEl = document.getElementById("last-updated");
         if (lastUpdatedEl && activeData.lastUpdated) {
             const updatedTime = new Date(activeData.lastUpdated);
-            const now = new Date();
             const diffMs = now - updatedTime;
             const diffMins = Math.floor(diffMs / 60000);
             const diffHours = Math.floor(diffMins / 60);
@@ -216,15 +221,19 @@ document.addEventListener("DOMContentLoaded", () => {
         monthLabels = [];
         hasAutoScrolled = false;
 
-        // Calculate dates for current year up to today (no future blank cells)
-        const now = new Date();
-        const currentYear = now.getFullYear();
-        const currentMonthIdx = now.getMonth();
-        const todayDateNum = now.getDate();
-        const startDate = new Date(currentYear, 0, 1); // Jan 1st
-        const endDate = new Date(currentYear, currentMonthIdx, todayDateNum); // Today
+        // Calculate date range: rolling last 12 months ending today (GitHub-style), or a fixed ?year=YYYY
+        let startDate;
+        let endDate;
+        if (useFixedYear) {
+            startDate = new Date(yearParam, 0, 1);
+            const yearEnd = new Date(yearParam, 11, 31);
+            endDate = yearParam === today.getFullYear() ? today : yearEnd;
+        } else {
+            endDate = today;
+            startDate = new Date(today.getFullYear() - 1, today.getMonth(), today.getDate() + 1);
+        }
 
-        // Find the Sunday before or on Jan 1st
+        // Find the Sunday before or on startDate
         const startDayOfWeek = startDate.getDay();
         const calendarStart = new Date(startDate);
         calendarStart.setDate(startDate.getDate() - startDayOfWeek);
@@ -253,7 +262,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             cell.classList.add(`level-${level}`);
 
-            const displayDate = `${months[currentDate.getMonth()]} ${currentDate.getDate()}`;
+            const displayDate = `${months[currentDate.getMonth()]} ${currentDate.getDate()}, ${currentDate.getFullYear()}`;
 
             cell.addEventListener("mouseenter", () => {
                 const rect = cell.getBoundingClientRect();
@@ -317,8 +326,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 tooltip.classList.add("hidden");
             });
 
-            // Check if we need to render a month label (only for the current year to avoid duplicates at edges)
-            if (currentDate.getDate() === 1 && currentDate.getFullYear() === currentYear) {
+            // Record month label whenever the 1st of a month falls in the rendered range
+            if (currentDate.getDate() === 1 && (!useFixedYear || currentDate.getFullYear() === yearParam)) {
                 const monthIdx = currentDate.getMonth();
                 const monthLabel = document.createElement("div");
                 monthLabel.className = "month-label";
@@ -338,6 +347,16 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         totalWeeks = currentDate.getDay() === 0 ? currentWeek : currentWeek + 1;
+
+        // Avoid crowding a 1-week trailing month label at the far right edge (e.g. Jan 1–2)
+        if (monthLabels.length > 1) {
+            const lastLabel = monthLabels[monthLabels.length - 1];
+            if (totalWeeks - lastLabel.week < 2) {
+                lastLabel.el.remove();
+                monthLabels.pop();
+            }
+        }
+
         updateGridLayout(true);
     }
 

@@ -12,6 +12,12 @@ const heatmapData = {
         "plugins"
       ]
     },
+    "2027-01-01": {
+      "count": 13,
+      "tools": [
+        "aera-breakdown"
+      ]
+    },
     "2026-12-10": {
       "count": 193,
       "tools": [
@@ -49,18 +55,18 @@ const heatmapData = {
         "interview-speech-analyzer"
       ]
     },
+    "2026-12-22": {
+      "count": 119,
+      "tools": [
+        "applens-desktop"
+      ]
+    },
     "2026-11-23": {
       "count": 80,
       "tools": [
         "NEET",
         "applens-desktop",
         "mobile-visual-review"
-      ]
-    },
-    "2026-12-22": {
-      "count": 119,
-      "tools": [
-        "applens-desktop"
       ]
     },
     "2026-12-14": {
@@ -222,19 +228,19 @@ const heatmapData = {
         "drop-viewer"
       ]
     },
-    "2026-10-12": {
-      "count": 75,
-      "tools": [
-        "FieldTimeTrackerAndroid",
-        "field-time-tracker"
-      ]
-    },
     "2026-09-17": {
       "count": 230,
       "tools": [
         "Snap",
         "Train UI",
         "design-systems",
+        "field-time-tracker"
+      ]
+    },
+    "2026-10-12": {
+      "count": 75,
+      "tools": [
+        "FieldTimeTrackerAndroid",
         "field-time-tracker"
       ]
     },
@@ -488,13 +494,6 @@ const heatmapData = {
         "lightweight-vlc-player"
       ]
     },
-    "2026-07-21": {
-      "count": 447,
-      "tools": [
-        "MangaReader_Project",
-        "Train UI"
-      ]
-    },
     "2026-07-09": {
       "count": 249,
       "tools": [
@@ -507,12 +506,11 @@ const heatmapData = {
         "pdf-teleprompter"
       ]
     },
-    "2026-07-22": {
-      "count": 35,
+    "2026-07-21": {
+      "count": 447,
       "tools": [
         "MangaReader_Project",
-        "Train UI",
-        "transparent-stroke-plugin"
+        "Train UI"
       ]
     },
     "2026-08-30": {
@@ -520,6 +518,14 @@ const heatmapData = {
       "tools": [
         "MangaReader_Project",
         "Train UI"
+      ]
+    },
+    "2026-07-22": {
+      "count": 35,
+      "tools": [
+        "MangaReader_Project",
+        "Train UI",
+        "transparent-stroke-plugin"
       ]
     },
     "2026-08-04": {
@@ -2473,8 +2479,8 @@ const heatmapData = {
       ]
     }
   },
-  "totalLastYear": 84465,
-  "totalTools": 119,
-  "productionRate": 9.9,
-  "lastUpdated": "2026-12-30T17:25:04.848996"
+  "totalLastYear": 84478,
+  "totalTools": 120,
+  "productionRate": 10.0,
+  "lastUpdated": "2027-01-01T21:40:45.218496"
 };
